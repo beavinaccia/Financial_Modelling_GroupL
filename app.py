@@ -189,6 +189,15 @@ st.markdown("""
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 html, body, [class*="css"], .stApp { font-family: 'Inter', sans-serif; letter-spacing: -0.01em; }
 .stApp { background: #f4f4f2; }
+/* Always light: the same colours on every laptop, even if the viewer uses dark mode */
+html, body, .stApp { color-scheme: light; }
+.stApp, .stApp [data-testid="stMarkdownContainer"], .stApp [data-testid="stWidgetLabel"],
+.stApp [data-testid="stExpander"] summary, .stApp [data-testid="stExpander"] details { color: #111111; }
+.stApp [data-testid="stExpander"] details { background: #ffffff; }
+header[data-testid="stHeader"] * { color: #111111; }
+.stApp .st-key-mix [data-testid="stExpander"] details { background: #191919; }
+.stApp .st-key-mix [data-testid="stExpander"] summary, .stApp .st-key-mix [data-testid="stWidgetLabel"],
+.stApp .st-key-mix [data-testid="stMarkdownContainer"] { color: #e9e9e4; }
 header[data-testid="stHeader"] { background: transparent; }
 .block-container { max-width: 1160px; padding-top: 1.5rem; }
 .st-key-hero, .st-key-tiles > div > div, .st-key-holdings, .st-key-compare {
